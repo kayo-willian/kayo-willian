@@ -166,5 +166,43 @@
       ],
       "note": "O computador testa a conectividade e envia o estado por USB. Dois LEDs no controlador mostram o resultado."
     }
+  },
+  "where-the-waters-meet": {
+    "en": {
+      "title": "Geospatial research",
+      "rows": [
+        [
+          "21",
+          "Water-surface MultiPolygons prepared in QGIS"
+        ],
+        [
+          "946",
+          "Satellite XYZ tiles generated with GDAL"
+        ],
+        [
+          "10",
+          "Automated tests passed in the alpha"
+        ]
+      ],
+      "note": "Local experiments, November 29, 2026. These counts do not establish geographic or scientific accuracy."
+    },
+    "pt": {
+      "title": "Pesquisa geoespacial",
+      "rows": [
+        [
+          "21",
+          "MultiPolygons de superfícies da água preparados no QGIS"
+        ],
+        [
+          "946",
+          "Blocos XYZ de satélite gerados com GDAL"
+        ],
+        [
+          "10",
+          "Testes automatizados aprovados na alpha"
+        ]
+      ],
+      "note": "Experimentos locais de 29 de novembro de 2026. Esses números não comprovam precisão geográfica ou científica."
+    }
   }
 }

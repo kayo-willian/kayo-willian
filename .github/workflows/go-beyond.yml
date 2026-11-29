@@ -45,6 +45,11 @@ jobs:
           for lang in en pt-br; do
             python -c 'from PIL import Image,ImageOps; import sys; im=ImageOps.exif_transpose(Image.open(sys.argv[1])).convert("RGB"); im=ImageOps.pad(im,(1200,400),method=Image.Resampling.LANCZOS,color="#050a12"); im.save(sys.argv[2],"WEBP",quality=90,method=6)' "$RUNNER_TEMP/waters-meet-$lang.png" "portfolio/assets/images/waters-meet-$lang.webp"
           done
+      - name: Prepare Waters Meet research screenshot from pinned source
+        run: |
+          curl --fail --silent --show-error --location 'https://raw.githubusercontent.com/kayo-willian/where-the-waters-meet/a7c2ab742724b33198e6f791c6b53874f048e5cc/docs/assets/evidence/2026-11-29/53-terrain-3d-sentinel-view.png' -o "$RUNNER_TEMP/waters-terrain.png"
+          test "$(git hash-object "$RUNNER_TEMP/waters-terrain.png")" = 7b47722fb95639a9e703808296cac65d24d6c46a
+          python -c 'from PIL import Image; import sys; im=Image.open(sys.argv[1]).convert("RGB"); im.thumbnail((1400,1000)); im.save(sys.argv[2],"WEBP",quality=92,method=6)' "$RUNNER_TEMP/waters-terrain.png" portfolio/assets/images/waters-meet-terrain.webp
       - name: Build static HTML and validate links
         run: python3 portfolio/build.py
       - name: Install Chromium test runner

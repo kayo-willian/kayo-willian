@@ -120,7 +120,10 @@ def check_home(page, base, width, lang, folder):
             assert page.locator('h1').inner_text()
             assert page.locator('.case-sources a').count() >= 2
             if case.parent.name == 'where-the-waters-meet':
-                assert page.locator('.case-reading img').get_attribute('src').endswith('/images/' + cover)
+                assert page.locator('.case-reading img').first.get_attribute('src').endswith('/images/' + cover)
+                assert page.locator('.case-reading img').nth(1).get_attribute('src').endswith('/images/waters-meet-terrain.webp')
+                page.locator('.case-reading img').nth(1).scroll_into_view_if_needed()
+                page.locator('.case-reading img').nth(1).evaluate('(img) => img.decode()')
                 assert page.locator('.language').get_attribute('href').endswith('projects/where-the-waters-meet/')
             if case.parent.name == 'arduino-linux-controller':
                 assert page.locator('h1').inner_text() == ('Projetos Arduino' if lang == 'pt' else 'Arduino Projects')
