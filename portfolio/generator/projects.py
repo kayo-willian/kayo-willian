@@ -16,9 +16,10 @@ def project_visual(page, item, cover=False):
         classes = 'concept-art cinematic-art' if generated else 'source-art'
         caption = page.t['generatedArt'] if generated else v['homeArtCaption']
         return f'<figure class="evidence-photo {classes}"><img width="{width}" height="{height}" loading="lazy" alt="{e(v["homeArtAlt"])}" src="{page.asset("images/"+item["homeArt"])}"><figcaption>{e(caption)}</figcaption></figure>'
-    if cover and item.get('cover'):
+    cover_file = v.get('cover', item.get('cover'))
+    if cover and cover_file:
         width,height = item['coverSize']
-        return f'<figure class="evidence-photo project-cover"><img width="{width}" height="{height}" loading="lazy" alt="{e(v["coverAlt"])}" src="{page.asset("images/"+item["cover"])}"><figcaption>{e(v["coverCaption"])}</figcaption></figure>'
+        return f'<figure class="evidence-photo project-cover"><img width="{width}" height="{height}" loading="lazy" alt="{e(v["coverAlt"])}" src="{page.asset("images/"+cover_file)}"><figcaption>{e(v["coverCaption"])}</figcaption></figure>'
     if item.get('image'):
         return photo(page,item)
     if item.get('illustration'):
@@ -51,8 +52,7 @@ def selected_work(page, projects):
   </div>
 </article>
 '''
-    order = ['soft-and-wet-homelab','oppy','arduino-linux-controller','scrolllock-rgb-fix','usb-presence-gate','channel-blue']
-    order += [p['id'] for p in projects if p['id'] not in [lead['id'],*order]]
+    order = [p['id'] for p in projects if p['id'] != lead['id']]
     cards = []
     for slug in order:
         p = lookup[slug]

@@ -133,6 +133,202 @@
     ]
   },
   {
+    "id": "where-the-waters-meet",
+    "name": "Where the Waters Meet",
+    "tags": [
+      "TypeScript",
+      "MapLibre GL JS 6",
+      "WebGL 2",
+      "Vite"
+    ],
+    "repo": "https://github.com/kayo-willian/where-the-waters-meet",
+    "en": {
+      "kind": "Geospatial exploration",
+      "summary": "An independent open-source project for exploring Amazonian waters, starting at the confluence of the Tapajós and Amazonas in Santarém.",
+      "detail": "The experimental bilingual map uses MapLibre GL JS and OpenStreetMap raster tiles, with interactive navigation, coordinates, a metric scale and local graphics diagnostics.",
+      "finding": "I tested the map on Ubuntu with Firefox, including the migration to MapLibre 6.20.0, worker configuration and production preview. The local npm audit reported zero vulnerabilities after the update.",
+      "scope": "Pre-release map only. Verified water surfaces, hydrological stations, official boundaries and the Follow the River feature remain under investigation. No hosted application or stable release is announced.",
+      "credit": "I conceived the project in Santarém and performed local testing. ChatGPT, Codex and Claude assisted planning, implementation, documentation and review.",
+      "links": [
+        {
+          "label": "Project overview",
+          "url": "https://github.com/kayo-willian/where-the-waters-meet/blob/main/README.md"
+        },
+        {
+          "label": "Architecture",
+          "url": "https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/ARCHITECTURE.md"
+        },
+        {
+          "label": "Data sources",
+          "url": "https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/DATA_SOURCES.md"
+        },
+        {
+          "label": "Roadmap",
+          "url": "https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/ROADMAP.md"
+        }
+      ],
+      "cover": "waters-meet-en.webp",
+      "coverAlt": "English project cover depicting the meeting of the Tapajós and Amazonas rivers in Santarém.",
+      "coverCaption": "Project cover based on a photograph of the confluence, with conceptual graphic treatment."
+    },
+    "pt": {
+      "name": "Onde as Águas se Encontram",
+      "kind": "Exploração geoespacial",
+      "summary": "Projeto independente e de código aberto para explorar as águas amazônicas, a partir do encontro dos rios Tapajós e Amazonas em Santarém.",
+      "detail": "O mapa experimental bilíngue utiliza MapLibre GL JS e blocos raster do OpenStreetMap, com navegação interativa, coordenadas, escala métrica e diagnóstico gráfico local.",
+      "finding": "Testei o mapa no Ubuntu com Firefox, incluindo a migração para MapLibre 6.20.0, a configuração do worker e a prévia de produção. O npm audit local não apontou vulnerabilidades após a atualização.",
+      "scope": "Mapa em pré-lançamento. Superfícies da água verificadas, estações hidrológicas, limites oficiais e a função Seguir o Rio ainda estão em investigação. Não há aplicação hospedada nem versão estável anunciada.",
+      "credit": "Idealizei o projeto em Santarém e realizei os testes locais. ChatGPT, Codex e Claude auxiliaram no planejamento, implementação, documentação e revisão.",
+      "links": [
+        {
+          "label": "Visão geral",
+          "url": "https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/pt-BR/README.md"
+        },
+        {
+          "label": "Arquitetura",
+          "url": "https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/pt-BR/ARQUITETURA.md"
+        },
+        {
+          "label": "Fontes de dados",
+          "url": "https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/pt-BR/FONTES_DE_DADOS.md"
+        },
+        {
+          "label": "Roteiro",
+          "url": "https://github.com/kayo-willian/where-the-waters-meet/blob/main/docs/pt-BR/ROTEIRO.md"
+        }
+      ],
+      "cover": "waters-meet-pt-br.webp",
+      "coverAlt": "Capa em português com o encontro dos rios Tapajós e Amazonas em Santarém.",
+      "coverCaption": "Capa do projeto baseada em fotografia do encontro das águas, com tratamento gráfico conceitual."
+    },
+    "coverSize": [
+      1200,
+      400
+    ]
+  },
+  {
+    "id": "scrolllock-rgb-fix",
+    "name": "Scroll Lock RGB Fix",
+    "tags": [
+      "Python",
+      "evdev",
+      "sysfs"
+    ],
+    "repo": "https://github.com/kayo-willian/scrolllock-rgb-fix",
+    "en": {
+      "kind": "Linux input devices",
+      "summary": "A Linux background service for keyboards whose RGB backlight is controlled by the physical Scroll Lock LED.",
+      "detail": "A small systemd service pairs a keyboard input device with its own Scroll Lock LED. It reads evdev events and writes the intended brightness back through sysfs.",
+      "finding": "A direct LED write switched the lights on in the original GNOME/Wayland setup. The daemon uses that firmware behavior to restore the chosen state after other LED events.",
+      "scope": "The original investigation covers one wired keyboard. Other lighting protocols and current-revision behavior across devices remain unverified.",
+      "credit": "The source distinguishes original hardware photographs from AI-enhanced illustrations. This photograph is cropped from the original.",
+      "links": [
+        {
+          "label": "Hardware record",
+          "url": "https://github.com/kayo-willian/scrolllock-rgb-fix/blob/main/docs/hardware-compatibility.md"
+        },
+        {
+          "label": "Daemon architecture",
+          "url": "https://github.com/kayo-willian/scrolllock-rgb-fix/blob/main/docs/architecture.md"
+        }
+      ],
+      "caption": "Enhanced image from the project documentation.",
+      "alt": "Blue illuminated keyboard from the Scroll Lock RGB Fix project.",
+      "homeArtAlt": "The real illuminated keyboard and a detail of its physical Scroll Lock key with the lighting symbol.",
+      "homeArtCaption": "Original keyboard and key detail from the project documentation."
+    },
+    "pt": {
+      "kind": "Dispositivos de entrada no Linux",
+      "summary": "Serviço em segundo plano para teclados cuja iluminação RGB é controlada pelo LED físico do Scroll Lock.",
+      "detail": "Um serviço do systemd associa o dispositivo de entrada ao próprio LED de Scroll Lock. Ele lê eventos pelo evdev e reaplica o brilho escolhido pelo sysfs.",
+      "finding": "No ambiente original com GNOME e Wayland, escrever diretamente no LED acendeu o teclado. O serviço usa esse comportamento do firmware para restaurar o estado após outros eventos de LED.",
+      "scope": "A investigação original cobre um teclado com fio. Outros protocolos de iluminação e o comportamento da versão atual em vários dispositivos seguem sem verificação.",
+      "credit": "O repositório distingue fotografias originais de ilustrações aprimoradas com IA. Esta imagem é um recorte da fotografia original.",
+      "links": [
+        {
+          "label": "Registro do hardware",
+          "url": "https://github.com/kayo-willian/scrolllock-rgb-fix/blob/main/pt-BR/docs/compatibilidade-de-hardware.md"
+        },
+        {
+          "label": "Arquitetura do serviço",
+          "url": "https://github.com/kayo-willian/scrolllock-rgb-fix/blob/main/pt-BR/docs/arquitetura.md"
+        }
+      ],
+      "caption": "Imagem aprimorada da documentação do projeto.",
+      "alt": "Teclado com iluminação azul do projeto Scroll Lock RGB Fix.",
+      "homeArtAlt": "Teclado real iluminado e detalhe da tecla física Scroll Lock com símbolo de iluminação.",
+      "homeArtCaption": "Teclado e detalhe da tecla presentes na documentação original."
+    },
+    "image": "scroll-lock-enhanced.webp",
+    "imageSize": [
+      1000,
+      750
+    ],
+    "homeArt": "scrolllock-rgb-fix.webp",
+    "homeArtSize": [
+      1200,
+      480
+    ],
+    "homeArtKind": "source"
+  },
+  {
+    "id": "usb-presence-gate",
+    "name": "USB Presence Gate",
+    "tags": [
+      "Python",
+      "udev",
+      "systemd"
+    ],
+    "repo": "https://github.com/kayo-willian/usb-presence-gate",
+    "en": {
+      "kind": "Service lifecycle",
+      "summary": "An experimental Linux USB presence observer and opt-in service gate for a disposable demonstration service; not an authentication product.",
+      "detail": "A worker reads USB descriptors through sysfs. udev events and a systemd timer trigger checks. An opt-in policy can start or stop the bundled demo service.",
+      "finding": "On the Debian test host, the observer recorded removal after its grace period and recognized the device on reinsertion. The public report also records cleanup after uninstall.",
+      "scope": "Experimental. Matching a descriptor establishes presence only. Later hardening changes still need fresh tests on physical hardware.",
+      "credit": "I defined the experiment and supplied the hardware evidence. AI tools assisted with architecture review, implementation, tests and documentation.",
+      "links": [
+        {
+          "label": "Hardware validation",
+          "url": "https://github.com/kayo-willian/usb-presence-gate/blob/main/docs/hardware-validation-2026-11-22.md"
+        },
+        {
+          "label": "Service lifecycle",
+          "url": "https://github.com/kayo-willian/usb-presence-gate/blob/main/docs/lifecycle.md"
+        }
+      ],
+      "illustrationAlt": "USB plug, device presence signal and system service state.",
+      "homeArtAlt": "Concept rendering of a USB device next to an illuminated server port."
+    },
+    "pt": {
+      "kind": "Ciclo de vida de serviços",
+      "summary": "Observador experimental de presença USB no Linux e controle opt-in de um serviço demonstrativo descartável; não é um produto de autenticação.",
+      "detail": "Um processo lê os descritores USB pelo sysfs. Eventos do udev e um temporizador do systemd acionam as verificações. Uma política opcional pode iniciar ou parar o serviço de demonstração.",
+      "finding": "No Debian, o observador registrou a retirada após o intervalo de tolerância e reconheceu o dispositivo na reinserção. O relatório público também registra a limpeza após a desinstalação.",
+      "scope": "Experimental. A correspondência de descritores só indica presença. As mudanças posteriores de robustez ainda precisam de novos testes em hardware.",
+      "credit": "Defini o experimento e registrei os testes físicos. Ferramentas de IA auxiliaram na revisão da arquitetura, implementação, testes e documentação.",
+      "links": [
+        {
+          "label": "Validação em hardware",
+          "url": "https://github.com/kayo-willian/usb-presence-gate/blob/main/pt-BR/docs/validacao-em-hardware-2026-11-22.md"
+        },
+        {
+          "label": "Ciclo de vida do serviço",
+          "url": "https://github.com/kayo-willian/usb-presence-gate/blob/main/pt-BR/docs/ciclo-de-vida.md"
+        }
+      ],
+      "illustrationAlt": "Conector USB, sinal de presença do dispositivo e estado de serviço.",
+      "homeArtAlt": "Renderização conceitual de um dispositivo USB próximo de uma porta iluminada de servidor."
+    },
+    "illustration": "usb-presence-gate.svg",
+    "homeArt": "usb-presence-gate.webp",
+    "homeArtSize": [
+      640,
+      213
+    ],
+    "homeArtKind": "generated"
+  },
+  {
     "id": "arduino-linux-controller",
     "name": "Arduino Projects",
     "tags": [
@@ -230,185 +426,6 @@
     "homeArtKind": "source"
   },
   {
-    "id": "oppy",
-    "name": "Oppy",
-    "tags": [
-      "Python",
-      "SQLite",
-      "Telegram"
-    ],
-    "repo": "https://github.com/kayo-willian/oppy",
-    "en": {
-      "kind": "Change detection",
-      "summary": "A self-hosted monitor for changes in public opportunity listings, with persistent state and Telegram notifications.",
-      "detail": "A Python parser compares each collection against the last valid one. SQLite stores each change and its pending notification in the same transaction.",
-      "finding": "If a source page is incomplete, the previous listing survives. Saved HTML lets the parser and delivery queue be tested offline.",
-      "scope": "One PSG connector is implemented. A crash just after Telegram accepts a message can still produce a duplicate delivery.",
-      "credit": "I defined the requirements, reviewed the pull requests and ran the Docker and smoke tests. ChatGPT and Claude helped plan the work. Codex wrote the code, tests and Docker setup.",
-      "links": [
-        {
-          "label": "Delivery guarantees",
-          "url": "https://github.com/kayo-willian/oppy/blob/main/docs/offline-core.md"
-        },
-        {
-          "label": "Parser rules",
-          "url": "https://github.com/kayo-willian/oppy/blob/main/docs/psg-parser.md"
-        }
-      ],
-      "illustrationAlt": "Public listings flowing into persistent storage and notification messages.",
-      "homeArtAlt": "Concept artwork of documents feeding a database and a notification service."
-    },
-    "pt": {
-      "kind": "Detecção de mudanças",
-      "summary": "Monitor self-hosted de mudanças em listas públicas de oportunidades, com estado persistente e notificações pelo Telegram.",
-      "detail": "Um parser em Python compara cada coleta com a última válida. O SQLite grava a mudança e a notificação pendente na mesma transação.",
-      "finding": "Se uma página vem incompleta, a listagem anterior é preservada. Com HTML salvo, é possível testar o parser e a fila de envio sem acessar o portal.",
-      "scope": "Há um conector implementado para o PSG. Se o processo parar logo após o Telegram aceitar uma mensagem, ela pode ser entregue duas vezes.",
-      "credit": "Defini os requisitos, revisei os pull requests e rodei os testes com Docker e os smoke tests. ChatGPT e Claude auxiliaram no planejamento. O Codex escreveu o código, os testes e a configuração do Docker.",
-      "links": [
-        {
-          "label": "Garantias de entrega",
-          "url": "https://github.com/kayo-willian/oppy/blob/main/pt-BR/docs/offline-core.md"
-        },
-        {
-          "label": "Regras do parser",
-          "url": "https://github.com/kayo-willian/oppy/blob/main/pt-BR/docs/psg-parser.md"
-        }
-      ],
-      "illustrationAlt": "Listagens públicas fluindo para armazenamento persistente e notificações.",
-      "homeArtAlt": "Arte conceitual de documentos alimentando um banco de dados e um serviço de notificações."
-    },
-    "illustration": "oppy.svg",
-    "homeArt": "oppy.webp",
-    "homeArtSize": [
-      480,
-      160
-    ],
-    "homeArtKind": "generated"
-  },
-  {
-    "id": "usb-presence-gate",
-    "name": "USB Presence Gate",
-    "tags": [
-      "Python",
-      "udev",
-      "systemd"
-    ],
-    "repo": "https://github.com/kayo-willian/usb-presence-gate",
-    "en": {
-      "kind": "Service lifecycle",
-      "summary": "An experimental Linux USB presence observer and opt-in service gate for a disposable demonstration service; not an authentication product.",
-      "detail": "A worker reads USB descriptors through sysfs. udev events and a systemd timer trigger checks. An opt-in policy can start or stop the bundled demo service.",
-      "finding": "On the Debian test host, the observer recorded removal after its grace period and recognized the device on reinsertion. The public report also records cleanup after uninstall.",
-      "scope": "Experimental. Matching a descriptor establishes presence only. Later hardening changes still need fresh tests on physical hardware.",
-      "credit": "I defined the experiment and supplied the hardware evidence. AI tools assisted with architecture review, implementation, tests and documentation.",
-      "links": [
-        {
-          "label": "Hardware validation",
-          "url": "https://github.com/kayo-willian/usb-presence-gate/blob/main/docs/hardware-validation-2026-11-22.md"
-        },
-        {
-          "label": "Service lifecycle",
-          "url": "https://github.com/kayo-willian/usb-presence-gate/blob/main/docs/lifecycle.md"
-        }
-      ],
-      "illustrationAlt": "USB plug, device presence signal and system service state.",
-      "homeArtAlt": "Concept rendering of a USB device next to an illuminated server port."
-    },
-    "pt": {
-      "kind": "Ciclo de vida de serviços",
-      "summary": "Observador experimental de presença USB no Linux e controle opt-in de um serviço demonstrativo descartável; não é um produto de autenticação.",
-      "detail": "Um processo lê os descritores USB pelo sysfs. Eventos do udev e um temporizador do systemd acionam as verificações. Uma política opcional pode iniciar ou parar o serviço de demonstração.",
-      "finding": "No Debian, o observador registrou a retirada após o intervalo de tolerância e reconheceu o dispositivo na reinserção. O relatório público também registra a limpeza após a desinstalação.",
-      "scope": "Experimental. A correspondência de descritores só indica presença. As mudanças posteriores de robustez ainda precisam de novos testes em hardware.",
-      "credit": "Defini o experimento e registrei os testes físicos. Ferramentas de IA auxiliaram na revisão da arquitetura, implementação, testes e documentação.",
-      "links": [
-        {
-          "label": "Validação em hardware",
-          "url": "https://github.com/kayo-willian/usb-presence-gate/blob/main/pt-BR/docs/validacao-em-hardware-2026-11-22.md"
-        },
-        {
-          "label": "Ciclo de vida do serviço",
-          "url": "https://github.com/kayo-willian/usb-presence-gate/blob/main/pt-BR/docs/ciclo-de-vida.md"
-        }
-      ],
-      "illustrationAlt": "Conector USB, sinal de presença do dispositivo e estado de serviço.",
-      "homeArtAlt": "Renderização conceitual de um dispositivo USB próximo de uma porta iluminada de servidor."
-    },
-    "illustration": "usb-presence-gate.svg",
-    "homeArt": "usb-presence-gate.webp",
-    "homeArtSize": [
-      640,
-      213
-    ],
-    "homeArtKind": "generated"
-  },
-  {
-    "id": "scrolllock-rgb-fix",
-    "name": "Scroll Lock RGB Fix",
-    "tags": [
-      "Python",
-      "evdev",
-      "sysfs"
-    ],
-    "repo": "https://github.com/kayo-willian/scrolllock-rgb-fix",
-    "en": {
-      "kind": "Linux input devices",
-      "summary": "A Linux background service for keyboards whose RGB backlight is controlled by the physical Scroll Lock LED.",
-      "detail": "A small systemd service pairs a keyboard input device with its own Scroll Lock LED. It reads evdev events and writes the intended brightness back through sysfs.",
-      "finding": "A direct LED write switched the lights on in the original GNOME/Wayland setup. The daemon uses that firmware behavior to restore the chosen state after other LED events.",
-      "scope": "The original investigation covers one wired keyboard. Other lighting protocols and current-revision behavior across devices remain unverified.",
-      "credit": "The source distinguishes original hardware photographs from AI-enhanced illustrations. This photograph is cropped from the original.",
-      "links": [
-        {
-          "label": "Hardware record",
-          "url": "https://github.com/kayo-willian/scrolllock-rgb-fix/blob/main/docs/hardware-compatibility.md"
-        },
-        {
-          "label": "Daemon architecture",
-          "url": "https://github.com/kayo-willian/scrolllock-rgb-fix/blob/main/docs/architecture.md"
-        }
-      ],
-      "caption": "Enhanced image from the project documentation.",
-      "alt": "Blue illuminated keyboard from the Scroll Lock RGB Fix project.",
-      "homeArtAlt": "The real illuminated keyboard and a detail of its physical Scroll Lock key with the lighting symbol.",
-      "homeArtCaption": "Original keyboard and key detail from the project documentation."
-    },
-    "pt": {
-      "kind": "Dispositivos de entrada no Linux",
-      "summary": "Serviço em segundo plano para teclados cuja iluminação RGB é controlada pelo LED físico do Scroll Lock.",
-      "detail": "Um serviço do systemd associa o dispositivo de entrada ao próprio LED de Scroll Lock. Ele lê eventos pelo evdev e reaplica o brilho escolhido pelo sysfs.",
-      "finding": "No ambiente original com GNOME e Wayland, escrever diretamente no LED acendeu o teclado. O serviço usa esse comportamento do firmware para restaurar o estado após outros eventos de LED.",
-      "scope": "A investigação original cobre um teclado com fio. Outros protocolos de iluminação e o comportamento da versão atual em vários dispositivos seguem sem verificação.",
-      "credit": "O repositório distingue fotografias originais de ilustrações aprimoradas com IA. Esta imagem é um recorte da fotografia original.",
-      "links": [
-        {
-          "label": "Registro do hardware",
-          "url": "https://github.com/kayo-willian/scrolllock-rgb-fix/blob/main/pt-BR/docs/compatibilidade-de-hardware.md"
-        },
-        {
-          "label": "Arquitetura do serviço",
-          "url": "https://github.com/kayo-willian/scrolllock-rgb-fix/blob/main/pt-BR/docs/arquitetura.md"
-        }
-      ],
-      "caption": "Imagem aprimorada da documentação do projeto.",
-      "alt": "Teclado com iluminação azul do projeto Scroll Lock RGB Fix.",
-      "homeArtAlt": "Teclado real iluminado e detalhe da tecla física Scroll Lock com símbolo de iluminação.",
-      "homeArtCaption": "Teclado e detalhe da tecla presentes na documentação original."
-    },
-    "image": "scroll-lock-enhanced.webp",
-    "imageSize": [
-      1000,
-      750
-    ],
-    "homeArt": "scrolllock-rgb-fix.webp",
-    "homeArtSize": [
-      1200,
-      480
-    ],
-    "homeArtKind": "source"
-  },
-  {
     "id": "channel-blue",
     "name": "Clean It Up! · Channel Blue",
     "tags": [
@@ -464,5 +481,62 @@
       480
     ],
     "homeArtKind": "source"
+  },
+  {
+    "id": "oppy",
+    "name": "Oppy",
+    "tags": [
+      "Python",
+      "SQLite",
+      "Telegram"
+    ],
+    "repo": "https://github.com/kayo-willian/oppy",
+    "en": {
+      "kind": "Change detection",
+      "summary": "A self-hosted monitor for changes in public opportunity listings, with persistent state and Telegram notifications.",
+      "detail": "A Python parser compares each collection against the last valid one. SQLite stores each change and its pending notification in the same transaction.",
+      "finding": "If a source page is incomplete, the previous listing survives. Saved HTML lets the parser and delivery queue be tested offline.",
+      "scope": "One PSG connector is implemented. A crash just after Telegram accepts a message can still produce a duplicate delivery.",
+      "credit": "I defined the requirements, reviewed the pull requests and ran the Docker and smoke tests. ChatGPT and Claude helped plan the work. Codex wrote the code, tests and Docker setup.",
+      "links": [
+        {
+          "label": "Delivery guarantees",
+          "url": "https://github.com/kayo-willian/oppy/blob/main/docs/offline-core.md"
+        },
+        {
+          "label": "Parser rules",
+          "url": "https://github.com/kayo-willian/oppy/blob/main/docs/psg-parser.md"
+        }
+      ],
+      "illustrationAlt": "Public listings flowing into persistent storage and notification messages.",
+      "homeArtAlt": "Concept artwork of documents feeding a database and a notification service."
+    },
+    "pt": {
+      "kind": "Detecção de mudanças",
+      "summary": "Monitor self-hosted de mudanças em listas públicas de oportunidades, com estado persistente e notificações pelo Telegram.",
+      "detail": "Um parser em Python compara cada coleta com a última válida. O SQLite grava a mudança e a notificação pendente na mesma transação.",
+      "finding": "Se uma página vem incompleta, a listagem anterior é preservada. Com HTML salvo, é possível testar o parser e a fila de envio sem acessar o portal.",
+      "scope": "Há um conector implementado para o PSG. Se o processo parar logo após o Telegram aceitar uma mensagem, ela pode ser entregue duas vezes.",
+      "credit": "Defini os requisitos, revisei os pull requests e rodei os testes com Docker e os smoke tests. ChatGPT e Claude auxiliaram no planejamento. O Codex escreveu o código, os testes e a configuração do Docker.",
+      "links": [
+        {
+          "label": "Garantias de entrega",
+          "url": "https://github.com/kayo-willian/oppy/blob/main/pt-BR/docs/offline-core.md"
+        },
+        {
+          "label": "Regras do parser",
+          "url": "https://github.com/kayo-willian/oppy/blob/main/pt-BR/docs/psg-parser.md"
+        }
+      ],
+      "illustrationAlt": "Listagens públicas fluindo para armazenamento persistente e notificações.",
+      "homeArtAlt": "Arte conceitual de documentos alimentando um banco de dados e um serviço de notificações."
+    },
+    "illustration": "oppy.svg",
+    "homeArt": "oppy.webp",
+    "homeArtSize": [
+      480,
+      160
+    ],
+    "homeArtKind": "generated"
   }
 ]

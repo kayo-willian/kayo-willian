@@ -43,7 +43,16 @@ def check_home(page, base, width, lang, folder):
     assert page.locator('blockquote').count() == 2
     assert page.locator('blockquote').first.get_attribute('lang') == ('pt-BR' if lang == 'pt' else 'en')
     assert ('O caminho mais curto era um desvio' if lang == 'pt' else 'The shortest route was a detour') in page.locator('blockquote').first.inner_text()
-    assert page.locator('.project-card img').count() == 6
+    assert page.locator('.project-card img').count() == 7
+    assert page.locator('.lead-case').get_attribute('id') == 'enterprise-noc-from-scratch'
+    assert page.locator('.project-card').evaluate_all('(cards) => cards.map(card => card.id)') == [
+        'soft-and-wet-homelab', 'where-the-waters-meet', 'scrolllock-rgb-fix',
+        'usb-presence-gate', 'arduino-linux-controller', 'channel-blue', 'oppy']
+    waters = page.locator('#where-the-waters-meet')
+    cover = 'waters-meet-pt-br.webp' if lang == 'pt' else 'waters-meet-en.webp'
+    assert waters.locator('img').get_attribute('src').endswith('/images/' + cover)
+    assert waters.locator('h3').inner_text() == ('Onde as Águas se Encontram' if lang == 'pt' else 'Where the Waters Meet')
+    assert waters.locator('.project-links a').first.get_attribute('href') == 'https://github.com/kayo-willian/where-the-waters-meet'
     for slug in ['oppy','usb-presence-gate','arduino-linux-controller','scrolllock-rgb-fix','channel-blue']:
         assert (page.locator(f'#{slug} img').get_attribute('src') or '').endswith(f'/images/{slug}.webp')
     arduino = page.locator('#arduino-linux-controller')
@@ -87,7 +96,7 @@ def check_home(page, base, width, lang, folder):
     lab = page.locator('#linux-networking-labs')
     assert lab.locator('.lab-body').is_visible()
     assert page.locator('.lab-body:visible').count() == 4
-    assert page.locator('.project-card').count() == 6
+    assert page.locator('.project-card').count() == 7
     assert page.locator('.hero-brand .golden-spiral').is_visible()
     assert 'Gyro Zeppeli' in page.locator('.quote figcaption').first.inner_text()
     assert page.locator('.quote figcaption a').first.get_attribute('href') == 'https://jojowiki.com/SBR_Chapter_84'
@@ -110,6 +119,9 @@ def check_home(page, base, width, lang, folder):
             check_width(page, width)
             assert page.locator('h1').inner_text()
             assert page.locator('.case-sources a').count() >= 2
+            if case.parent.name == 'where-the-waters-meet':
+                assert page.locator('.case-reading img').get_attribute('src').endswith('/images/' + cover)
+                assert page.locator('.language').get_attribute('href').endswith('projects/where-the-waters-meet/')
             if case.parent.name == 'arduino-linux-controller':
                 assert page.locator('h1').inner_text() == ('Projetos Arduino' if lang == 'pt' else 'Arduino Projects')
                 assert page.locator('.case-text h2').first.inner_text() == 'Arduino Linux Controller'

@@ -36,6 +36,15 @@ jobs:
           python -c 'from PIL import Image,ImageOps; import sys; im=ImageOps.exif_transpose(Image.open(sys.argv[1])).convert("RGB"); im.thumbnail((1000,750)); im=ImageOps.pad(im,(1000,750),color="#070d16"); im.save(sys.argv[2],quality=88)' "$RUNNER_TEMP/scroll-lock.png" portfolio/assets/images/scroll-lock-enhanced.webp
       - name: Compose artwork from original project photographs
         run: python portfolio/generator/project_media.py
+      - name: Prepare localized Waters Meet covers from pinned source
+        run: |
+          curl --fail --silent --show-error --location 'https://raw.githubusercontent.com/kayo-willian/where-the-waters-meet/10e98c910f3d80a7635f8dc2216b6ced73b8dd67/docs/assets/cover1.png' -o "$RUNNER_TEMP/waters-meet-en.png"
+          curl --fail --silent --show-error --location 'https://raw.githubusercontent.com/kayo-willian/where-the-waters-meet/10e98c910f3d80a7635f8dc2216b6ced73b8dd67/docs/assets/cover2.png' -o "$RUNNER_TEMP/waters-meet-pt-br.png"
+          test "$(git hash-object "$RUNNER_TEMP/waters-meet-en.png")" = 5078d3d4e0679f40a1b661d01a7e9f1760a60a85
+          test "$(git hash-object "$RUNNER_TEMP/waters-meet-pt-br.png")" = d8fdf1d0cba17e308fa8b0daba62bd886ee62012
+          for lang in en pt-br; do
+            python -c 'from PIL import Image,ImageOps; import sys; im=ImageOps.exif_transpose(Image.open(sys.argv[1])).convert("RGB"); im=ImageOps.pad(im,(1200,400),method=Image.Resampling.LANCZOS,color="#050a12"); im.save(sys.argv[2],"WEBP",quality=90,method=6)' "$RUNNER_TEMP/waters-meet-$lang.png" "portfolio/assets/images/waters-meet-$lang.webp"
+          done
       - name: Build static HTML and validate links
         run: python3 portfolio/build.py
       - name: Install Chromium test runner
