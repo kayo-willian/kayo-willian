@@ -20,4 +20,4 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Third-party data and imagery are excluded from the MIT grant above. The generated waters-meet-terrain.webp is a resized screenshot containing modified Copernicus Sentinel data 2026 (Earth Search), OpenStreetMap contributor data and Mapzen/AWS Terrain Tiles. See https://github.com/kayo-willian/where-the-waters-meet/tree/main/docs/assets/evidence/2026-11-29 for attribution and terms.
+Third-party data and imagery are excluded from the MIT grant above and retain their respective terms.

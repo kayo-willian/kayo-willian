@@ -90,10 +90,6 @@ def project_page(page, item, next_item):
     sections = ''.join(f'<section><h2>{t[label]}</h2><p>{e(v[key])}</p></section>' for label,key in research if v.get(key))
     links = ''.join(link(l['url'],l['label']) for l in v['links'])
     visual = project_visual(page,item,cover=not item.get('image'))
-    if item['id'] == 'where-the-waters-meet':
-        caption = ('Local terrain experiment, November 29, 2026. Contains modified Copernicus Sentinel data 2026 (Earth Search); © OpenStreetMap contributors; Mapzen/AWS Terrain Tiles. Water overlays disabled; ANA/IBAMA credited in the interface.' if page.lang == 'en' else 'Experimento local de terreno, 29 de novembro de 2026. Contains modified Copernicus Sentinel data 2026 (Earth Search); © colaboradores do OpenStreetMap; Mapzen/AWS Terrain Tiles. Camadas de água desativadas; ANA/IBAMA creditada na interface.')
-        alt = 'Sentinel-2 imagery over experimental 3D terrain in Santarém' if page.lang == 'en' else 'Imagem Sentinel-2 sobre terreno 3D experimental em Santarém'
-        visual += f'<figure class="evidence-photo"><img loading="lazy" alt="{e(alt)}" src="{page.asset("images/waters-meet-terrain.webp")}"><figcaption>{e(caption)} <a href="https://github.com/kayo-willian/where-the-waters-meet/tree/main/docs/assets/evidence/2026-11-29">{"Source credits" if page.lang == "en" else "Créditos das fontes"}</a></figcaption></figure>'
     tags = ' · '.join(item['tags'])
     title = v.get('name', item['name'])
     project_intro = (f'<section><h2>{e(v["projectTitle"])}</h2><p>{e(v["projectIntro"])}</p></section>'
