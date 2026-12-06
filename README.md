@@ -38,8 +38,7 @@ curiosity  : The Unknown
 
 <em>“The shortest route was a detour; it was the detour that was our shortest path.”</em>
 
-Gyro Zeppeli · <em>Steel Ball Run</em>  
-Hirohiko Araki · <a href="https://jojowiki.com/SBR_Chapter_84">ch. 84</a>
+Gyro Zeppeli · <em>Steel Ball Run</em>
 
 </div>
 
