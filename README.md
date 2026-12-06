@@ -24,19 +24,6 @@ interests  : Hardware & Software
 activities : Testing, Research & Development
 curiosity  : The Unknown
 ```
-
-**`$ cat projects.yaml`**
-
-<pre><img src="./assets/project-labels/networking.svg" width="78" height="14" align="absmiddle" alt="networking" /> : <a href="https://github.com/kayo-willian/enterprise-noc-from-scratch">Enterprise NOC</a>
-<img src="./assets/project-labels/homelab.svg" width="78" height="14" align="absmiddle" alt="homelab" /> : <a href="https://github.com/kayo-willian/soft-and-wet-homelab">Soft &amp; Wet</a>
-<img src="./assets/project-labels/utility.svg" width="78" height="14" align="absmiddle" alt="utility" /> : <a href="https://github.com/kayo-willian/scrolllock-rgb-fix">Scroll Lock RGB Fix</a>
-<img src="./assets/project-labels/system.svg" width="78" height="14" align="absmiddle" alt="system" /> : <a href="https://github.com/kayo-willian/usb-presence-gate">USB Presence Gate</a>
-<img src="./assets/project-labels/hardware.svg" width="78" height="14" align="absmiddle" alt="hardware" /> : <a href="https://github.com/kayo-willian/arduino-projects">Arduino Projects</a>
-<img src="./assets/project-labels/automation.svg" width="78" height="14" align="absmiddle" alt="automation" /> : <a href="https://github.com/kayo-willian/oppy">Oppy</a></pre>
-
-</td>
-<td width="42%" align="center" valign="middle">
-
 <img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="100%" alt="animation" />
 
 </td>
