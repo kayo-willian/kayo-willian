@@ -36,9 +36,10 @@ curiosity  : The Unknown
 
 <div align="center">
 
-<em>“One day I would be a better hand at the game. One day I would learn how to laugh. Pablo was waiting for me, and Mozart too.”</em>
+<em>“The shortest route was a detour; it was the detour that was our shortest path.”</em>
 
-— Harry Haller, <em>Steppenwolf</em> (Hermann Hesse, 1927)
+Gyro Zeppeli · <em>Steel Ball Run</em>  
+Hirohiko Araki · <a href="https://jojowiki.com/SBR_Chapter_84">ch. 84</a>
 
 </div>
 
