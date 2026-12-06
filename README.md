@@ -4,7 +4,6 @@
 
 ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624)
 ![Networking](https://img.shields.io/badge/Networking-161B22?style=flat-square&logo=cisco&logoColor=049FD9)
-![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED)
 ![Open Source](https://img.shields.io/badge/Open%20Source-161B22?style=flat-square&logo=opensourceinitiative&logoColor=3DA639)
 
 </div>
