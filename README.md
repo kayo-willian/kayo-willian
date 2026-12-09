@@ -17,14 +17,18 @@
 <tr>
 <td width="50%" valign="middle">
 
-**`$ cat profile.yaml`**
+**`$ cat self.yaml`**
 
 ```yaml
+kernel     : Human
 ecosystem  : GNU/Linux
 philosophy : Open Source
 focus      : Networks & Infrastructure
 interests  : Hardware & Software
 activities : Testing, Research & Development
+protocol   : 808
+dimension  : 4th
+frequency  : Waves
 curiosity  : The Unknown
 ```
 
