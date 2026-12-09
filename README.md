@@ -27,8 +27,6 @@ focus      : Networks & Infrastructure
 interests  : Hardware & Software
 activities : Testing, Research & Development
 protocol   : 808
-dimension  : 4th
-frequency  : Waves
 curiosity  : The Unknown
 ```
 
