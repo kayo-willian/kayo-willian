@@ -19,6 +19,7 @@
 ```yaml
 ecosystem  : GNU/Linux
 philosophy : Open Source
+focus      : Networks & Infrastructure
 interests  : Hardware & Software
 activities : Testing, Research & Development
 curiosity  : The Unknown
