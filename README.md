@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/808s-and-diamonds.svg" width="100%" alt="808s &amp; DIAMONDS" />
+<img src="./assets/808s-terminal.svg" width="100%" alt="808s &amp; DIAMONDS" />
 
 ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624)
 ![Networking](https://img.shields.io/badge/Networking-161B22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDQ5RkQ5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iOSIgeT0iMiIgd2lkdGg9IjYiIGhlaWdodD0iNSIgcng9IjEiLz48cmVjdCB4PSIyIiB5PSIxNyIgd2lkdGg9IjYiIGhlaWdodD0iNSIgcng9IjEiLz48cmVjdCB4PSIxNiIgeT0iMTciIHdpZHRoPSI2IiBoZWlnaHQ9IjUiIHJ4PSIxIi8%2BPHBhdGggZD0iTTEyIDd2NU01IDE3di01aDE0djUiLz48L3N2Zz4%3D)
