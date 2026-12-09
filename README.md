@@ -17,8 +17,6 @@
 <tr>
 <td width="50%" valign="middle">
 
-**`$ cat self.yaml`**
-
 ```yaml
 kernel     : Human
 ecosystem  : GNU/Linux
