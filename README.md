@@ -15,7 +15,7 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="middle">
 
 **`$ cat self.yaml`**
 
@@ -33,7 +33,7 @@ curiosity  : The Unknown
 ```
 
 </td>
-<td width="50%" align="center" valign="top">
+<td width="50%" align="center" valign="middle">
 <img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="100%" alt="animation" />
 </td>
 </tr>
