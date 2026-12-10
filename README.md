@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="./assets/animated-wave-header.svg" width="100%" alt="Animated black and blue header wave" />
+
+</div>
+
 <table width="100%">
 <tr>
 <td width="50%" valign="middle">
@@ -41,6 +47,6 @@ Gyro Zeppeli · <em>Steel Ball Run</em>
 [![Email](https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:kayowillian.net@protonmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=githubpages&logoColor=white)](https://kayo-willian.github.io/kayo-willian/)
 
-<img src="./assets/footer.svg" width="100%" alt="Black and blue footer" />
+<img src="./assets/animated-wave-footer.svg" width="100%" alt="Animated black and blue footer wave" />
 
 </div>
