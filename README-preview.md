@@ -15,9 +15,11 @@
 
 ## About Me
 
-I'm a technology enthusiast from Brazil with a focus on computer networks, GNU/Linux and infrastructure. I like understanding how systems work, from the physical hardware and network connections to the software and services running on top of them.
+**I build around the problems I encounter.**
 
-I use this GitHub as a record of my experiments, personal projects and hands-on learning. I build things that solve problems I encounter, document what works and what fails, and share the results so others can inspect and learn from them.
+A network rack, an old notebook with 2 GB of RAM, a keyboard whose backlight refused to stay on. They became an enterprise network lab, a Debian home server and a Linux background service. That is how most of my projects begin: with something tangible that I want to understand or make work differently.
+
+I am drawn to the layers beneath the interface: how packets travel, how operating systems communicate with hardware, how services fail and how to bring them back. My repositories are an archive of that curiosity, including configurations, experiments, failures, fixes and the occasional strange idea. I prefer to leave a record of the process rather than just a polished result.
 
 <table width="100%">
 <tr>
@@ -56,13 +58,11 @@ curiosity  : The Unknown
 
 </div>
 
-My main interests are networking, Linux system administration and cybersecurity. I'm interested in how protocols, operating systems and infrastructure interact, and how automation can make systems easier to maintain.
+Networks and GNU/Linux are the foundation of my work. Bash and Python are tools I use to automate tasks and build utilities; Go is a direction I am starting to explore. Cybersecurity and OSINT are areas of ongoing learning, not claims of professional specialization.
 
-- **Networks & infrastructure:** routing, switching, VLANs, addressing, network services, monitoring and troubleshooting.
-- **GNU/Linux:** server administration, system services, permissions, hardware integration and command-line tools.
-- **Security & OSINT:** exploring system security, access control and open-source intelligence as areas of learning.
-- **Programming:** Bash and Python for practical scripts and applications. Go is a language I intend to explore more deeply.
-- **Containers & virtualization:** using isolated environments to deploy services, reproduce problems and test configurations.
+**Network infrastructure:** routing, switching, segmentation, DNS, DHCP and observability.  
+**Linux systems:** services, permissions, hardware interfaces and troubleshooting.  
+**Software:** command-line utilities, automation, local-network applications and containerized services.
 
 ---
 
@@ -79,49 +79,153 @@ My main interests are networking, Linux system administration and cybersecurity.
 
 </div>
 
-I work on a mix of infrastructure projects, software utilities and laboratories. Some are finished personal tools; others are experiments or records of an ongoing learning process.
+### 01 / Infrastructure & Systems
 
-### Featured Projects
+<table width="100%">
+<tr><td colspan="2" valign="top">
+<h3>Enterprise NOC | From Scratch</h3>
+<p><img src="https://img.shields.io/badge/FEATURED-PROJECT-0B3D91?style=for-the-badge&amp;labelColor=0D0D0D" alt="Featured project" /></p>
+<p><code>Cisco Catalyst</code> · <code>VLAN</code> · <code>Debian</code> · <code>Docker</code> · <code>Zabbix</code> · <code>Grafana</code></p>
+<p>My first network administration project. I planned and implemented a corporate infrastructure in a real physical lab, using Cisco routing and switching equipment, structured cabling, Linux servers, Windows workstations and centralized monitoring. The fictional company was Tapajós Inovações; the infrastructure was real.</p>
+<p><strong>7 VLANs</strong> · <strong>10 containers</strong> · <strong>12 monitored hosts</strong> · <strong>1,820 Zabbix items</strong> · <strong>1,082 triggers</strong></p>
+<p><sub>Figures from the documented lab and historical monitoring captures, not live infrastructure metrics.</sub></p>
+</td></tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/kayo-willian/enterprise-noc-from-scratch/blob/main/docs/assets/images/physical/cisco-router-switch-patch-panel.jpg"><img src="https://raw.githubusercontent.com/kayo-willian/enterprise-noc-from-scratch/main/docs/assets/images/physical/cisco-router-switch-patch-panel.jpg" width="100%" alt="Physical Cisco router, switch and patch panel" /></a><br/><sub>Physical infrastructure</sub></td>
+<td width="50%" align="center"><a href="https://github.com/kayo-willian/enterprise-noc-from-scratch/blob/main/docs/assets/images/monitoring/zabbix/zabbix_dashboard1.png"><img src="https://raw.githubusercontent.com/kayo-willian/enterprise-noc-from-scratch/main/docs/assets/images/monitoring/zabbix/zabbix_dashboard1.png" width="100%" alt="Historical Zabbix NOC dashboard" /></a><br/><sub>Centralized monitoring</sub></td>
+</tr>
+<tr><td colspan="2"><p><a href="https://github.com/kayo-willian/enterprise-noc-from-scratch"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p></td></tr>
+</table>
 
-| Project | What it is |
-| --- | --- |
-| [Enterprise NOC from Scratch](https://github.com/kayo-willian/enterprise-noc-from-scratch) | My first network administration project: a physical corporate lab with Cisco equipment, seven VLANs, Linux servers, containers, network services and centralized monitoring. |
-| [Penguin Scripts](https://github.com/kayo-willian/penguin-scripts) | A personal Bash toolkit for GNU/Linux post-installation, administration, services, networking and diagnostics, with standalone scripts. |
-| [Paisley Spark](https://github.com/kayo-willian/paisley-spark) | A native Linux desktop application for controlling compatible Samsung TVs over the local network, without a cloud account. |
-| [Soft & Wet](https://github.com/kayo-willian/soft-and-wet-homelab) | A Debian homelab built from a low-resource laptop, exploring self-hosting and the trade-offs of limited hardware. |
+<table width="100%">
+<tbody>
+<tr>
+<td width="50%" valign="top">
+<h4>Soft &amp; Wet</h4>
+<p><code>Debian 13</code> · <code>Docker</code> · <code>SSH</code> · <code>Self-hosting</code></p>
+<p>A home server built from an Intel Atom notebook with 2 GB of RAM. An experiment in making limited hardware useful instead of replacing it.</p>
+<p><a href="https://github.com/kayo-willian/soft-and-wet-homelab"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Penguin Scripts</h4>
+<p><code>Bash</code> · <code>APT</code> · <code>DNF</code> · <code>ShellCheck</code></p>
+<p>My personal GNU/Linux toolkit for Debian, Ubuntu and Fedora, with reusable administration and networking scripts, standalone tools and automated validation.</p>
+<p><a href="https://github.com/kayo-willian/penguin-scripts"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+### 02 / Software & Utilities
+
+<table width="100%">
+<tbody>
+<tr>
+<td width="50%" valign="top">
+<h4>Paisley Spark</h4>
+<p><code>Linux</code> · <code>Samsung TV</code> · <code>LAN</code> · <code>Desktop</code></p>
+<p>A native Linux desktop application for controlling a compatible Samsung television across the local network. No cloud account required.</p>
+<p><a href="https://github.com/kayo-willian/paisley-spark"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Scroll Lock RGB Fix</h4>
+<p><code>Python</code> · <code>evdev</code> · <code>sysfs</code> · <code>systemd</code></p>
+<p>A background service born from a real keyboard problem: controlling Scroll Lock-based backlighting on GNOME/Wayland.</p>
+<p><a href="https://github.com/kayo-willian/scrolllock-rgb-fix"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>USB Presence Gate</h4>
+<p><code>Python</code> · <code>udev</code> · <code>sysfs</code> · <code>systemd</code></p>
+<p>An experimental USB presence observer and disposable service gate for headless Linux. Not an authentication or production security system.</p>
+<p><a href="https://github.com/kayo-willian/usb-presence-gate"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Oppy</h4>
+<p><code>Python</code> · <code>SQLite</code> · <code>Telegram</code> · <code>Monitoring</code></p>
+<p>A self-hosted monitor that detects changes in public course listings and sends notifications without submitting applications.</p>
+<p><a href="https://github.com/kayo-willian/oppy"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+### 03 / Network & Linux Laboratories
+
+<table width="100%">
+<tbody>
+<tr>
+<td width="50%" valign="top">
+<h4>Packet Tracer Labs</h4>
+<p><code>Cisco</code> · <code>VLAN</code> · <code>Routing</code> · <code>OSPF</code></p>
+<p>Eleven documented simulations and four supplementary OSPF records, from addressing fundamentals to multi-router networks.</p>
+<p><a href="https://github.com/kayo-willian/packet-tracer-labs"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Linux Networking Labs</h4>
+<p><code>Linux</code> · <code>DHCP</code> · <code>DNS</code> · <code>Wi-Fi</code></p>
+<p>Real terminal output, interface discovery and wireless driver troubleshooting on physical Linux hosts.</p>
+<p><a href="https://github.com/kayo-willian/linux-networking-labs"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>Debian Server Labs</h4>
+<p><code>Debian</code> · <code>Zabbix</code> · <code>Grafana</code> · <code>Nginx</code></p>
+<p>Fourteen records following a physical Debian server through administration, network services and remote monitoring.</p>
+<p><a href="https://github.com/kayo-willian/debian-server-labs"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Ubuntu Server Labs</h4>
+<p><code>Ubuntu</code> · <code>VirtualBox</code> · <code>SSH</code> · <code>HTTP</code></p>
+<p>Six virtual-server labs covering installation, networking, administration, permissions, packages and web service deployment.</p>
+<p><a href="https://github.com/kayo-willian/ubuntu-server-labs"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+### 04 / Other Experiments
+
+<table width="100%">
+<tbody>
+<tr>
+<td width="50%" valign="top">
+<h4>Where the Waters Meet</h4>
+<p><code>Geospatial</code> · <code>TypeScript</code> · <code>MapLibre</code> · <code>QGIS</code></p>
+<p>An independent early-stage exploration of Amazonian waters, beginning where the Tapajós and Amazon rivers meet.</p>
+<p><a href="https://github.com/kayo-willian/where-the-waters-meet"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h4>Arduino Projects</h4>
+<p><code>Arduino</code> · <code>C++</code> · <code>Python</code> · <code>USB</code></p>
+<p>Physical prototypes including a Linux desktop controller with media controls, screen locking and connectivity indicators.</p>
+<p><a href="https://github.com/kayo-willian/arduino-projects"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>Linux USB Security Token (Fork)</h4>
+<p><code>Linux</code> · <code>PAM</code> · <code>udev</code> · <code>GDM</code></p>
+<p>An educational fork with bilingual documentation and recorded USB-plus-password validation. The upstream design remains credited to its author.</p>
+<p><a href="https://github.com/kayo-willian/linux-usb-security-token"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h4>BT Battery (Fork)</h4>
+<p><code>GNOME</code> · <code>Python</code> · <code>BlueZ</code> · <code>D-Bus</code></p>
+<p>A documentation-focused fork of a Bluetooth headset battery indicator and monitoring CLI, preserving the original code and authorship.</p>
+<p><a href="https://github.com/kayo-willian/bt-battery"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table width="100%"><tr><td valign="top"><h4>Channel Blue</h4><p><code>GDevelop 5</code> · <code>2D Game</code></p><p>An earlier educational game project exploring interactive design beyond my current technical focus.</p><p><a href="https://github.com/kayo-willian/channel-blue"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p></td></tr></table>
 
 <div align="center">
 
-<a href="https://github.com/kayo-willian/paisley-spark"><img src="https://raw.githubusercontent.com/kayo-willian/paisley-spark/main/docs/images/dark.png" width="47%" alt="Paisley Spark dark theme" /></a>
-<a href="https://github.com/kayo-willian/paisley-spark"><img src="https://raw.githubusercontent.com/kayo-willian/paisley-spark/main/docs/images/light.png" width="47%" alt="Paisley Spark light theme" /></a>
-
-<sub>Paisley Spark: dark and light themes</sub>
-
-</div>
-
-### Networking & Linux Labs
-
-I document lab environments, commands, configurations, observations and troubleshooting rather than just publishing the final working result.
-
-| Repository | Focus |
-| --- | --- |
-| [Packet Tracer Labs](https://github.com/kayo-willian/packet-tracer-labs) | Network simulations, routing, subnetting, DNS and OSPF. |
-| [Linux Networking Labs](https://github.com/kayo-willian/linux-networking-labs) | Real Linux network discovery and wireless troubleshooting. |
-| [Ubuntu Server Labs](https://github.com/kayo-willian/ubuntu-server-labs) | Virtual server installation, networking, users, packages and Nginx. |
-| [Debian Server Labs](https://github.com/kayo-willian/debian-server-labs) | Physical server administration, monitoring, firewall rules and network services. |
-
-### Other Tools & Experiments
-
-| Repository | Purpose |
-| --- | --- |
-| [Oppy](https://github.com/kayo-willian/oppy) | Self-hosted public course-listing monitor with Telegram notifications. |
-| [Scroll Lock RGB Fix](https://github.com/kayo-willian/scrolllock-rgb-fix) | Linux background service for keyboard backlight behavior. |
-| [USB Presence Gate](https://github.com/kayo-willian/usb-presence-gate) | Experimental USB presence observer and demonstration service gate, not an authentication system. |
-| [Arduino Projects](https://github.com/kayo-willian/arduino-projects) | Physical prototypes, including a USB-connected Linux controller. |
-
-<div align="center">
-
-[Explore all repositories](https://github.com/kayo-willian?tab=repositories) · [View my portfolio](https://kayo-willian.github.io/kayo-willian/)
+[Browse all repositories](https://github.com/kayo-willian?tab=repositories)
 
 </div>
 
@@ -129,7 +233,7 @@ I document lab environments, commands, configurations, observations and troubles
 
 ## Beyond Technology
 
-Technology is a big part of what I do, but it isn't everything. Music and fiction also influence how I express myself. The title **808s & DIAMONDS** combines references to Kanye West's *808s & Heartbreak* and *Diamonds from Sierra Leone*. The name, the artwork and the references are part of my personal identity.
+Not everything needs to be technical. **808s & DIAMONDS** brings together *808s & Heartbreak* and *Diamonds from Sierra Leone*. Music, fiction and the freedom to follow an idea are part of this profile too. The repositories document what I build; the rest is here because I want it to be.
 
 <div align="center">
 
@@ -154,7 +258,7 @@ Gyro Zeppeli · <em>Steel Ball Run</em>
 [![X](https://img.shields.io/badge/-%20-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kayowestlion)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+)](https://www.linkedin.com/in/kayo-willian)
 [![Email](https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:kayowillian.net@protonmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=githubpages&logoColor=white)](https://kayo-willian.github.io/kayo-willian/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMiIgeT0iNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE2IiByeD0iMiIvPjxwYXRoIGQ9Ik0yIDloMjBNNiA2LjVoLjAxTTkgNi41aC4wMW0tMSA2IDMgMi0zIDJtNiAwaDQiLz48L3N2Zz4%3D)](https://kayo-willian.github.io/kayo-willian/)
 
 <img src="./assets/footer.svg" width="100%" alt="Black and blue footer" />
 
