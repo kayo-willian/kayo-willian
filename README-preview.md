@@ -15,11 +15,13 @@
 
 ## About Me
 
-**I build around the problems I encounter.**
+**I want to understand the systems I depend on, not just use them.**
 
-A network rack, an old notebook with 2 GB of RAM, a keyboard whose backlight refused to stay on. They became an enterprise network lab, a Debian home server and a Linux background service. That is how most of my projects begin: with something tangible that I want to understand or make work differently.
+What interests me about technology is what happens beneath the surface: the path a packet takes across a network, the way GNU/Linux interacts with hardware, and the reasons a system behaves differently from what I expected.
 
-I am drawn to the layers beneath the interface: how packets travel, how operating systems communicate with hardware, how services fail and how to bring them back. My repositories are an archive of that curiosity, including configurations, experiments, failures, fixes and the occasional strange idea. I prefer to leave a record of the process rather than just a polished result.
+That curiosity takes me from physical network racks to the Linux terminal, from repurposing old hardware to developing my own tools. I have built a corporate network in a physical laboratory, turned a limited notebook into a home server and developed software to solve problems I encountered on my own machines.
+
+I see open source as a way to investigate, experiment and share knowledge without treating technology as a black box. This GitHub is a record of that process. The configurations, failed attempts, technical decisions and working solutions matter to me as much as the code itself.
 
 <table width="100%">
 <tr>
