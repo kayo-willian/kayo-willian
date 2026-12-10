@@ -82,18 +82,17 @@ Networks and GNU/Linux are the foundation of my work. Bash and Python are tools 
 ### 01 / Infrastructure & Systems
 
 <table width="100%">
-<tr><td colspan="2" valign="top">
+<tr><td colspan="2" valign="top" align="center">
 <h3>Enterprise NOC | From Scratch</h3>
-<p><img src="https://img.shields.io/badge/FEATURED-PROJECT-0B3D91?style=for-the-badge&amp;labelColor=0D0D0D" alt="Featured project" /></p>
+<p><img src="https://img.shields.io/badge/FEATURED-PROJECT-0B3D91?style=for-the-badge&amp;labelColor=0D0D0D" alt="Featured project" />
+<a href="https://github.com/kayo-willian/enterprise-noc-from-scratch"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p>
 <p><code>Cisco Catalyst</code> · <code>VLAN</code> · <code>Debian</code> · <code>Docker</code> · <code>Zabbix</code> · <code>Grafana</code></p>
 <p>My first network administration project. I planned and implemented a corporate infrastructure in a real physical lab, using Cisco routing and switching equipment, structured cabling, Linux servers, Windows workstations and centralized monitoring. The fictional company was Tapajós Inovações; the infrastructure was real.</p>
 <p><strong>7 VLANs</strong> · <strong>10 containers</strong> · <strong>12 monitored hosts</strong> · <strong>1,820 Zabbix items</strong> · <strong>1,082 triggers</strong></p>
-<p><sub>Figures from the documented lab and historical monitoring captures, not live infrastructure metrics.</sub></p>
 </td></tr>
 <tr>
 <td colspan="2" align="center"><a href="https://github.com/kayo-willian/enterprise-noc-from-scratch"><img src="https://raw.githubusercontent.com/kayo-willian/enterprise-noc-from-scratch/main/docs/assets/brand/enterprise-noc-banner.png" width="100%" alt="Enterprise NOC from Scratch cover" /></a></td>
 </tr>
-<tr><td colspan="2"><p><a href="https://github.com/kayo-willian/enterprise-noc-from-scratch"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p></td></tr>
 </table>
 
 <table width="100%">
