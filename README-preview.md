@@ -15,13 +15,13 @@
 
 ## About Me
 
-**I want to understand the systems I depend on, not just use them.**
+**Curiosity is what drives me. Technology is where I put it to work.**
 
-What interests me about technology is what happens beneath the surface: the path a packet takes across a network, the way GNU/Linux interacts with hardware, and the reasons a system behaves differently from what I expected.
+I'm from Santarém, in the Brazilian Amazon. My interests lie at the intersection of computer networks, GNU/Linux, hardware and software. I'm especially drawn to the things I don't yet understand, whether it's a protocol, an operating system or an unfamiliar idea.
 
-That curiosity takes me from physical network racks to the Linux terminal, from repurposing old hardware to developing my own tools. I have built a corporate network in a physical laboratory, turned a limited notebook into a home server and developed software to solve problems I encountered on my own machines.
+I value intellectual independence, the freedom to experiment and the right to question how things are done. Open source appeals to me for that reason: knowledge should be accessible, technology should be understood, and there should always be room to explore a different approach.
 
-I see open source as a way to investigate, experiment and share knowledge without treating technology as a black box. This GitHub is a record of that process. The configurations, failed attempts, technical decisions and working solutions matter to me as much as the code itself.
+I'm not interested in defining myself by a programming language, a particular tool or a single field of computing. I would rather remain curious, change my mind when I learn something new, and follow my interests wherever they lead.
 
 <table width="100%">
 <tr>
