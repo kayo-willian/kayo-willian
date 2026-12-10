@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="Kayo Willian">
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop stop-color="#000000"/>
+      <stop offset=".55" stop-color="#0d0d0d"/>
+      <stop offset="1" stop-color="#0b3d91"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path fill="url(#background)" d="M0 0H1000V87C850 116 690 120 500 90S160 64 0 99Z">
+      <animate attributeName="d" values="M0 0H1000V87C850 116 690 120 500 90S160 64 0 99Z;M0 0H1000V99C850 64 690 60 500 90S160 116 0 87Z;M0 0H1000V87C850 116 690 120 500 90S160 64 0 99Z" dur="7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </path>
+    <text x="500" y="58" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="700" font-size="34" letter-spacing="2">KAYO WILLIAN</text>
+  </g>
+</svg>
