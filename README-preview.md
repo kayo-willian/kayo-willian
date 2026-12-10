@@ -91,8 +91,7 @@ Networks and GNU/Linux are the foundation of my work. Bash and Python are tools 
 <p><sub>Figures from the documented lab and historical monitoring captures, not live infrastructure metrics.</sub></p>
 </td></tr>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/kayo-willian/enterprise-noc-from-scratch/blob/main/docs/assets/images/physical/cisco-router-switch-patch-panel.jpg"><img src="https://raw.githubusercontent.com/kayo-willian/enterprise-noc-from-scratch/main/docs/assets/images/physical/cisco-router-switch-patch-panel.jpg" width="100%" alt="Physical Cisco router, switch and patch panel" /></a><br/><sub>Physical infrastructure</sub></td>
-<td width="50%" align="center"><a href="https://github.com/kayo-willian/enterprise-noc-from-scratch/blob/main/docs/assets/images/monitoring/zabbix/zabbix_dashboard1.png"><img src="https://raw.githubusercontent.com/kayo-willian/enterprise-noc-from-scratch/main/docs/assets/images/monitoring/zabbix/zabbix_dashboard1.png" width="100%" alt="Historical Zabbix NOC dashboard" /></a><br/><sub>Centralized monitoring</sub></td>
+<td colspan="2" align="center"><a href="https://github.com/kayo-willian/enterprise-noc-from-scratch"><img src="https://raw.githubusercontent.com/kayo-willian/enterprise-noc-from-scratch/main/docs/assets/brand/enterprise-noc-banner.png" width="100%" alt="Enterprise NOC from Scratch cover" /></a></td>
 </tr>
 <tr><td colspan="2"><p><a href="https://github.com/kayo-willian/enterprise-noc-from-scratch"><img src="https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&amp;logo=github&amp;logoColor=2F81F7" alt="OPEN REPO" /></a></p></td></tr>
 </table>
