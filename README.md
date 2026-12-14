@@ -25,7 +25,7 @@ kernel     : Human
 ecosystem  : GNU/Linux
 philosophy : Open Source
 focus      : Networks & Infrastructure
-interests  : Hardware & Software
+interests  : Hardware & Programming
 activities : Testing, Research & Development
 protocol   : 808
 curiosity  : The Unknown
