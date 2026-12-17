@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236" role="img" aria-labelledby="title desc">
+<title id="title">Protocol 808 / network laboratory</title>
+<desc id="desc">An illustrative network of a client, router and Go service, with animated packets moving in both directions. This is decorative, not live network telemetry.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d16"/><stop offset="1" stop-color="#0c1b32"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#24426b" stroke-opacity=".24" stroke-width="1"/></pattern>
+ <linearGradient id="edge"><stop stop-color="#1b3760"/><stop offset=".5" stop-color="#4776ad"/><stop offset="1" stop-color="#1b3760"/></linearGradient>
+ <style>.packet{fill:#75d7ff}.return{fill:#3482f6}.node{fill:#0c1626;stroke:#345b91;stroke-width:1.5}.label{font-family:ui-monospace,Consolas,monospace;fill:#e1edff;font-size:19px;font-weight:600}.small{font-family:ui-monospace,Consolas,monospace;fill:#91a9c6;font-size:13px;letter-spacing:1px}@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>
+</defs>
+<rect x="1" y="1" width="998" height="234" rx="12" fill="url(#bg)" stroke="#24456e"/>
+<rect x="2" y="2" width="996" height="232" rx="11" fill="url(#grid)"/>
+<path d="M1 42H999M1 198H999" stroke="#284268"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="1.4">
+ <circle cx="24" cy="22" r="4" fill="#58bfff"/><text x="39" y="27" fill="#9ac9ff">808 / PERSONAL NETWORK LAB</text>
+ <text x="975" y="27" text-anchor="end" fill="#8fa8c9">ILLUSTRATIVE TOPOLOGY</text>
+</g>
+<g fill="none" stroke="url(#edge)" stroke-width="2">
+ <path d="M280 107H420M580 107H720"/><path d="M280 141H420M580 141H720"/>
+</g>
+<g class="moving">
+ <rect class="packet" x="-10" y="-4" width="20" height="8" rx="3"><animateMotion path="M280 107H420" dur="2.2s" repeatCount="indefinite"/></rect>
+ <rect class="packet" x="-10" y="-4" width="20" height="8" rx="3"><animateMotion path="M580 107H720" dur="2.2s" begin=".7s" repeatCount="indefinite"/></rect>
+ <rect class="return" x="-10" y="-4" width="20" height="8" rx="3"><animateMotion path="M720 141H580" dur="2.6s" repeatCount="indefinite"/></rect>
+ <rect class="return" x="-10" y="-4" width="20" height="8" rx="3"><animateMotion path="M420 141H280" dur="2.6s" begin=".7s" repeatCount="indefinite"/></rect>
+</g>
+<g>
+ <rect class="node" x="64" y="67" width="216" height="111" rx="10"/>
+ <g fill="none" stroke="#75d7ff" stroke-width="2" stroke-linecap="round"><rect x="151" y="82" width="42" height="26" rx="3"/><path d="M172 108v7m-12 0h24"/></g>
+ <text class="label" x="172" y="140" text-anchor="middle">CLIENT</text><text class="small" x="172" y="159" text-anchor="middle">ENDPOINT</text>
+ <rect class="node" x="420" y="67" width="160" height="111" rx="10"/>
+ <g stroke="#75d7ff" stroke-width="2" fill="none" stroke-linecap="round"><rect x="478" y="85" width="44" height="24" rx="5"/><path d="M486 93h12m-3-3 3 3-3 3m19 5h-12m3-3-3 3 3 3"/></g>
+ <text class="label" x="500" y="140" text-anchor="middle">NETWORK</text><text class="small" x="500" y="159" text-anchor="middle">ROUTING</text>
+ <rect class="node" x="720" y="67" width="216" height="111" rx="10"/>
+ <g stroke="#75d7ff" stroke-width="2" fill="none" stroke-linecap="round"><rect x="807" y="82" width="42" height="13" rx="3"/><rect x="807" y="100" width="42" height="13" rx="3"/><path d="M814 88h3m-3 18h3m6-18h18m-18 18h18"/></g>
+ <text class="label" x="828" y="140" text-anchor="middle">GO SERVICE</text><text class="small" x="828" y="159" text-anchor="middle">PROTOCOL LOGIC</text>
+</g>
+<g class="small" text-anchor="middle"><text x="350" y="91">DATA</text><text x="650" y="91">DATA</text><text x="350" y="164">RETURN</text><text x="650" y="164">RETURN</text></g>
+<text x="500" y="220" text-anchor="middle" fill="#97b1d5" font-size="13" font-family="ui-monospace,Consolas,monospace" letter-spacing="2">DESIGN  /  IMPLEMENT  /  VALIDATE</text>
+</svg>
