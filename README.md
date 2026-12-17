@@ -20,8 +20,9 @@ I'm studying how computer networks are designed, implemented, and operated while
 
 ## Education & Training
 
-- **Network Administrator** · SENAC · 200 hours · November 2026
+- **CCNA 1: Introduction to Networks** · Cisco Networking Academy · Planned for February 2027
 - **Network Defense** · SENAC · 32 hours · December 2026
+- **Network Administrator** · SENAC · 200 hours · November 2026
 - **Network Technician Career Path** · Cisco Networking Academy · 70 hours · October 2026
 
 ## Technical Experience
@@ -61,7 +62,7 @@ I'm studying how computer networks are designed, implemented, and operated while
 
 - Network engineering and architecture: routing, switching, network design, and protocol fundamentals.
 - Go: language fundamentals, concurrency, sockets, and network programming.
-- Preparing to begin CCNA 1 in January 2027.
+- Preparing to begin CCNA 1 in February 2027.
 
 ## Technology Stack
 
