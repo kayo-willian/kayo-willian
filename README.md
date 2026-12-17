@@ -2,6 +2,71 @@
 
 <img src="./assets/animated-wave-name.svg" width="100%" alt="Kayo Willian" />
 
+</div>
+
+## About
+
+I'm studying how computer networks are designed, implemented, and operated while exploring Go for network programming and protocol development. This profile documents my practical work, experiments, and ongoing technical studies.
+
+## Technical Knowledge
+
+| Area | Knowledge |
+| --- | --- |
+| Networking | TCP/IP, routing, switching, VLANs, DHCP, DNS, NAT, SNMP |
+| Physical Infrastructure | Structured cabling, racks, patch panels |
+| Systems | GNU/Linux, network services, containerization |
+| Observability | Zabbix, Grafana, Uptime Kuma |
+| Programming | Go (learning), Python, Bash |
+
+## Education & Training
+
+- **Network Administrator** · SENAC · 200 hours · November 2026
+- **Network Defense** · SENAC · 32 hours · December 2026
+- **Network Technician Career Path** · Cisco Networking Academy · 70 hours · October 2026
+
+## Technical Experience
+
+### Enterprise Networking
+
+[Enterprise NOC From Scratch](https://github.com/kayo-willian/enterprise-noc-from-scratch) · Physical training laboratory
+
+- Implemented network segmentation across 7 VLANs using Cisco C8200L and C9200L equipment.
+- Configured and integrated network services and 10 Docker containers.
+- Documented monitoring of 12 hosts and 1,820 items with Zabbix and Grafana, alongside network topology and troubleshooting.
+
+### Network Protocol Development
+
+[Touch of Cthulhu](https://github.com/kayo-willian/touch-of-cthulhu) · Personal project
+
+- Developed an experimental application-layer protocol (TOCP) for real-time input transmission over UDP between Android and GNU/Linux.
+- Implemented a Go receiver, session pairing, authenticated datagrams, and input-state recovery mechanisms.
+- Validated communication and input handling on real devices; documented architecture, protocol behavior, and limitations.
+
+### Self-hosted Infrastructure
+
+[Soft & Wet](https://github.com/kayo-willian/soft-and-wet-homelab) · Personal laboratory
+
+- Repurposed a laptop with 2 GB of RAM as a headless Debian 13 server.
+- Configured SSH administration, Docker Compose services, and remote connectivity through Tailscale.
+- Validated access to a self-hosted music service from outside the local network.
+
+### System Automation
+
+[Penguin Scripts](https://github.com/kayo-willian/penguin-scripts) · Personal project
+
+- Organized reusable Bash scripts for system configuration, network administration, and service deployment.
+- Added dry-run support and automated validation across Debian, Ubuntu, and Fedora.
+
+## Current Studies
+
+- Network engineering and architecture: routing, switching, network design, and protocol fundamentals.
+- Go: language fundamentals, concurrency, sockets, and network programming.
+- Preparing to begin CCNA 1 in January 2027.
+
+## Technology Stack
+
+<div align="center">
+
 ![Network Engineering](https://img.shields.io/badge/Network%20Engineering-161B22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDQ5RkQ5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iOSIgeT0iMiIgd2lkdGg9IjYiIGhlaWdodD0iNSIgcng9IjEiLz48cmVjdCB4PSIyIiB5PSIxNyIgd2lkdGg9IjYiIGhlaWdodD0iNSIgcng9IjEiLz48cmVjdCB4PSIxNiIgeT0iMTciIHdpZHRoPSI2IiBoZWlnaHQ9IjUiIHJ4PSIxIi8%2BPHBhdGggZD0iTTEyIDd2NU01IDE3di01aDE0djUiLz48L3N2Zz4%3D)
 ![Network Architecture](https://img.shields.io/badge/Network%20Architecture-161B22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNThBNkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjciIHJ4PSIyIi8%2BPHJlY3QgeD0iMyIgeT0iMTQiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3IiByeD0iMiIvPjxwYXRoIGQ9Ik03IDYuNWguMDFNNyAxNy41aC4wMU0xMSA2LjVoNk0xMSAxNy41aDYiLz48L3N2Zz4%3D)
 ![Go](https://img.shields.io/badge/Go-161B22?style=flat-square&logo=go&logoColor=00ADD8)
