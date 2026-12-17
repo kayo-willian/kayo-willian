@@ -22,28 +22,6 @@ I build personal projects and experiments around computer networks, infrastructu
 
 </div>
 
-<img src="./assets/terminal-field-notes.svg" width="100%" alt="Field notes. Networking: TCP/IP, routing, switching, VLANs, DHCP, DNS, NAT, SNMP. Lab: Cisco equipment, cabling, GNU/Linux, containers and services. Focus: network architecture, Go, sockets and communication protocols." />
-
-<img src="./assets/terminal-learning-path.svg" width="100%" alt="Learning path. February 2027: CCNA 1 Introduction to Networks, planned. December 2026: Network Defense, SENAC, 32h. November 2026: Network Administrator, SENAC, 200h. October 2026: Network Technician, Cisco NetAcad, 70h." />
-
-### [ selected projects ]
-
-<img src="./assets/terminal-project-noc.svg" width="100%" alt="Enterprise NOC From Scratch: physical Cisco C8200L/C9200L lab; 7 VLANs, 12 monitored hosts, 10 containers and SNMP recovery. Cisco, TCP/IP, SNMP, Docker, Zabbix and Grafana." />
-
-[![Open Repo](https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&logo=github&logoColor=2F81F7)](https://github.com/kayo-willian/enterprise-noc-from-scratch)
-
-<img src="./assets/terminal-project-toc.svg" width="100%" alt="Touch of Cthulhu: Android touchscreen controller and Go receiver; experimental TOCP over UDP with authenticated input and recovery. Go, Kotlin, UDP and HMAC-SHA256." />
-
-[![Open Repo](https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&logo=github&logoColor=2F81F7)](https://github.com/kayo-willian/touch-of-cthulhu)
-
-<img src="./assets/terminal-project-soft.svg" width="100%" alt="Soft &amp; Wet: headless Debian server on a laptop with 2 GB RAM; SSH administration and external music-service access. Debian, Docker Compose, SSH and Tailscale." />
-
-[![Open Repo](https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&logo=github&logoColor=2F81F7)](https://github.com/kayo-willian/soft-and-wet-homelab)
-
-<img src="./assets/terminal-project-penguin.svg" width="100%" alt="Penguin Scripts: reusable system configuration, networking and service scripts; dry-run support and stable profiles validated in clean virtual machines. Bash, Debian, Ubuntu and Fedora." />
-
-[![Open Repo](https://img.shields.io/badge/OPEN%20REPO-0D0D0D?style=for-the-badge&logo=github&logoColor=2F81F7)](https://github.com/kayo-willian/penguin-scripts)
-
 <table width="100%">
 <tr>
 <td width="50%" valign="middle">
