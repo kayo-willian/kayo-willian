@@ -18,9 +18,11 @@
 
 I build personal projects and experiments around computer networks, infrastructure, and open-source software. My work ranges from network labs and self-hosted services to communication protocols and network software developed with Go.
 
-<img src="./assets/personal-terminal-night.svg" width="100%" alt="Kayo's personal workspace: animated terminal, night skyline and the message Understand the unknown. Networks, protocols and Go." />
-
 </div>
+
+<p align="left">
+  <img src="./assets/night-session.svg" width="98%" alt="Animated night terminal: tracing signals in the dark, with a rainy city skyline and rotating command examples." />
+</p>
 
 <table width="100%">
 <tr>
