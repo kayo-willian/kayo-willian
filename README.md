@@ -2,71 +2,7 @@
 
 <img src="./assets/animated-wave-name.svg" width="100%" alt="Kayo Willian" />
 
-</div>
-
-## About
-
-I'm studying how computer networks are designed, implemented, and operated while exploring Go for network programming and protocol development. This profile documents my practical work, experiments, and ongoing technical studies.
-
-## Technical Knowledge
-
-| Area | Knowledge |
-| --- | --- |
-| Networking | TCP/IP, routing, switching, VLANs, DHCP, DNS, NAT, SNMP |
-| Physical Infrastructure | Structured cabling, racks, patch panels |
-| Systems | GNU/Linux, network services, containerization |
-| Observability | Zabbix, Grafana, Uptime Kuma |
-| Programming | Go (learning), Python, Bash |
-
-## Education & Training
-
-- **CCNA 1: Introduction to Networks** · Cisco Networking Academy · Planned for February 2027
-- **Network Defense** · SENAC · 32 hours · December 2026
-- **Network Administrator** · SENAC · 200 hours · November 2026
-- **Network Technician Career Path** · Cisco Networking Academy · 70 hours · October 2026
-
-## Technical Experience
-
-### Enterprise Networking
-
-[Enterprise NOC From Scratch](https://github.com/kayo-willian/enterprise-noc-from-scratch) · Physical training laboratory
-
-- Implemented network segmentation across 7 VLANs using Cisco C8200L and C9200L equipment.
-- Configured and integrated network services and 10 Docker containers.
-- Documented monitoring of 12 hosts and 1,820 items with Zabbix and Grafana, alongside network topology and troubleshooting.
-
-### Network Protocol Development
-
-[Touch of Cthulhu](https://github.com/kayo-willian/touch-of-cthulhu) · Personal project
-
-- Developed an experimental application-layer protocol (TOCP) for real-time input transmission over UDP between Android and GNU/Linux.
-- Implemented a Go receiver, session pairing, authenticated datagrams, and input-state recovery mechanisms.
-- Validated communication and input handling on real devices; documented architecture, protocol behavior, and limitations.
-
-### Self-hosted Infrastructure
-
-[Soft & Wet](https://github.com/kayo-willian/soft-and-wet-homelab) · Personal laboratory
-
-- Repurposed a laptop with 2 GB of RAM as a headless Debian 13 server.
-- Configured SSH administration, Docker Compose services, and remote connectivity through Tailscale.
-- Validated access to a self-hosted music service from outside the local network.
-
-### System Automation
-
-[Penguin Scripts](https://github.com/kayo-willian/penguin-scripts) · Personal project
-
-- Organized reusable Bash scripts for system configuration, network administration, and service deployment.
-- Added dry-run support and automated validation across Debian, Ubuntu, and Fedora.
-
-## Current Studies
-
-- Network engineering and architecture: routing, switching, network design, and protocol fundamentals.
-- Go: language fundamentals, concurrency, sockets, and network programming.
-- Preparing to begin CCNA 1 in February 2027.
-
-## Technology Stack
-
-<div align="center">
+I'm studying how networks are designed and how systems communicate, using Go to explore network programming and protocol development.
 
 ![Network Engineering](https://img.shields.io/badge/Network%20Engineering-161B22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDQ5RkQ5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iOSIgeT0iMiIgd2lkdGg9IjYiIGhlaWdodD0iNSIgcng9IjEiLz48cmVjdCB4PSIyIiB5PSIxNyIgd2lkdGg9IjYiIGhlaWdodD0iNSIgcng9IjEiLz48cmVjdCB4PSIxNiIgeT0iMTciIHdpZHRoPSI2IiBoZWlnaHQ9IjUiIHJ4PSIxIi8%2BPHBhdGggZD0iTTEyIDd2NU01IDE3di01aDE0djUiLz48L3N2Zz4%3D)
 ![Network Architecture](https://img.shields.io/badge/Network%20Architecture-161B22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNThBNkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjciIHJ4PSIyIi8%2BPHJlY3QgeD0iMyIgeT0iMTQiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3IiByeD0iMiIvPjxwYXRoIGQ9Ik03IDYuNWguMDFNNyAxNy41aC4wMU0xMSA2LjVoNk0xMSAxNy41aDYiLz48L3N2Zz4%3D)
@@ -82,7 +18,81 @@ I'm studying how computer networks are designed, implemented, and operated while
 ![Podman](https://img.shields.io/badge/Podman-161B22?style=flat-square&logo=podman&logoColor=892CA0)
 ![Hardware](https://img.shields.io/badge/Hardware-161B22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQThCOUNDIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iNSIgeT0iNSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiByeD0iMiIvPjxyZWN0IHg9IjkiIHk9IjkiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxIi8%2BPHBhdGggZD0iTTkgMnYzTTE1IDJ2M005IDE5djNNMTUgMTl2M00yIDloM00yIDE1aDNNMTkgOWgzTTE5IDE1aDMiLz48L3N2Zz4%3D)
 
+<img src="./assets/network-lab-808.svg" width="100%" alt="Protocol 808: illustrative network topology with packets moving between a client, a network, and a Go service." />
+
 </div>
+
+### Field notes
+
+**Networking:** TCP/IP, routing, switching, VLANs, DHCP, DNS, NAT and SNMP.
+
+**Hands-on:** structured cabling, Cisco equipment, GNU/Linux, network services, containers and observability.
+
+**Current focus:** network architecture, Go, concurrency, sockets and communication protocols.
+
+### Learning path
+
+`2027.02` &nbsp; **CCNA 1: Introduction to Networks** · Cisco Networking Academy · *Planned*  
+`2026.12` &nbsp; **Network Defense** · SENAC · 32h  
+`2026.11` &nbsp; **Network Administrator** · SENAC · 200h  
+`2026.10` &nbsp; **Network Technician Career Path** · Cisco Networking Academy · 70h
+
+### Projects from the lab
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<sub><b>01 / NETWORK ARCHITECTURE</b></sub>
+
+**[Enterprise NOC From Scratch](https://github.com/kayo-willian/enterprise-noc-from-scratch)**
+
+Physical training lab with Cisco C8200L and C9200L equipment. Implemented network segmentation, network services and monitoring.
+
+**7 VLANs · 12 monitored hosts · 10 containers**
+
+`Cisco` `TCP/IP` `SNMP`
+
+</td>
+<td width="50%" valign="top">
+
+<sub><b>02 / PROTOCOL DEVELOPMENT</b></sub>
+
+**[Touch of Cthulhu](https://github.com/kayo-willian/touch-of-cthulhu)**
+
+Built an Android controller with a Go receiver and TOCP. Tested real-time input transmission, session pairing and authenticated datagrams on real devices.
+
+`Go` `Kotlin` `UDP` `TOCP`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub><b>03 / INFRASTRUCTURE</b></sub>
+
+**[Soft &amp; Wet](https://github.com/kayo-willian/soft-and-wet-homelab)**
+
+Repurposed a laptop with 2 GB of RAM as a Debian server. Validated remote administration and access to a self-hosted service outside the local network.
+
+`Debian` `Docker Compose` `SSH` `Tailscale`
+
+</td>
+<td width="50%" valign="top">
+
+<sub><b>04 / AUTOMATION</b></sub>
+
+**[Penguin Scripts](https://github.com/kayo-willian/penguin-scripts)**
+
+Built reusable scripts for system configuration, networking and service deployment, with dry-run support and automated validation.
+
+`Bash` `Debian` `Ubuntu` `Fedora`
+
+</td>
+</tr>
+</table>
+
+---
 
 <table width="100%">
 <tr>
