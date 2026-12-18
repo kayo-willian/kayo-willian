@@ -47,6 +47,10 @@ curiosity    : The Unknown
 </tr>
 </table>
 
+<p align="center">
+  <img src="./assets/homelab-animated.gif" width="100%" alt="Pixel-art network homelab with Linux Tux and Go Gopher, a restored computer, network rack and mobile controller." />
+</p>
+
 <div align="center">
 
 <img src="./assets/i-use-fedora-btw.svg" width="142" height="20" alt="I use Fedora, btw." />
