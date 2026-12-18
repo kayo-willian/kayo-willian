@@ -48,7 +48,7 @@ curiosity    : The Unknown
 </table>
 
 <p align="center">
-  <img src="./assets/homelab-animated.gif" width="100%" alt="Pixel-art network homelab with Linux Tux and Go Gopher, a restored computer, network rack and mobile controller." />
+  <img src="./assets/homelab-animated-v2.gif" width="100%" alt="Pixel-art network homelab with Linux Tux and Go Gopher, a restored computer, network rack and mobile controller." />
 </p>
 
 <div align="center">
