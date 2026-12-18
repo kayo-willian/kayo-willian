@@ -20,10 +20,6 @@ I build personal projects and experiments around computer networks, infrastructu
 
 </div>
 
-<p align="left">
-  <img src="./assets/night-session.svg" width="98%" alt="Animated night terminal: tracing signals in the dark, with a rainy city skyline and rotating command examples." />
-</p>
-
 <table width="100%">
 <tr>
 <td width="50%" valign="middle">
@@ -46,6 +42,10 @@ curiosity    : The Unknown
 </td>
 </tr>
 </table>
+
+<p align="left">
+  <img src="./assets/night-session.svg" width="98%" alt="Animated night terminal: tracing signals in the dark, with a rainy city skyline and rotating command examples." />
+</p>
 
 <p align="center">
   <img src="./assets/homelab-animated-v2.gif" width="100%" alt="Pixel-art network homelab with Linux Tux and Go Gopher, a restored computer, network rack and mobile controller." />
