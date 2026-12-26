@@ -53,12 +53,6 @@ curiosity    : The Unknown
 
 <div align="center">
 
-<img src="./assets/i-use-fedora-btw.svg" width="142" height="20" alt="I use Fedora, btw." />
-
-</div>
-
-<div align="center">
-
 <img src="./assets/animated-wave-footer.svg" width="100%" alt="Animated black and blue footer wave" />
 
 </div>
