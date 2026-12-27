@@ -13,10 +13,3 @@ Hi, I'm Kayo. Exploring computer networks, GNU/Linux and everything that travels
 <p align="center">
   <img src="./assets/night-session.svg" width="98%" alt="Animated night terminal: tracing signals in the dark, with a rainy city skyline and rotating command examples." />
 </p>
-
-<div align="center">
-
-![I Feel Like Kanye West](https://img.shields.io/badge/I%20Feel%20Like%20Kanye%20West-161B22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTEiIGN5PSIxMiIgcj0iMTAiIGZpbGw9IiNDN0NFRDgiIHN0cm9rZT0iI0U1RTdFQiIgc3Ryb2tlLXdpZHRoPSIuNiIvPjxwYXRoIGQ9Ik0xMSAxMkw0IDVBMTAgMTAgMCAwIDEgMTkgN1oiIGZpbGw9IiNFREYyRjciLz48cGF0aCBkPSJNMTEgMTJMMTcgMjBBMTAgMTAgMCAwIDEgMiAxNloiIGZpbGw9IiM4NTkyQTMiLz48Y2lyY2xlIGN4PSIxMSIgY3k9IjEyIiByPSI1IiBmaWxsPSJub25lIiBzdHJva2U9IiNEREUzRUEiLz48Y2lyY2xlIGN4PSIxMSIgY3k9IjEyIiByPSIyLjQiIGZpbGw9IiMxNjFCMjIiLz48cmVjdCB4PSIxNiIgeT0iOCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgZmlsbD0iI0UzMjIyNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTUgMjAgMTIpIi8%2BPC9zdmc%2B)
-![I use Debian, btw.](./assets/debian-btw.svg)
-
-</div>
